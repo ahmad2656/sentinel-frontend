@@ -1,0 +1,24 @@
+@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as *;
+
+.chart-tooltip {
+  background: $bg-elevated;
+  border: 1px solid $border-medium;
+  border-radius: $radius-md;
+  padding: 10px $spacing-md;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.5);
+}
+
+.chart-tooltip__label {
+  color: $text-secondary;
+  font-size: $font-size-xs;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  margin-bottom: 2px;
+}
+
+.chart-tooltip__value {
+  color: $text-primary;
+  font-weight: 700;
+  font-size: $font-size-sm;
+}

@@ -1,0 +1,51 @@
+$bg-dark: #0a0e14;
+$bg-darker: #050709;
+$bg-elevated: #10151d;
+$card-bg: rgba(255, 255, 255, 0.04);
+
+$text-primary: #ffffff;
+$text-secondary: #a6b0bf;
+$text-muted: #6b7688;
+
+$accent-blue: #58a6ff;
+$accent-blue-dark: #3d7fd1;
+$accent-purple: #8b7fff;
+$accent-yellow: #ffc107;
+$accent-red: #ff4d4d;
+$accent-green: #3fb950;
+
+$gradient-primary: linear-gradient(135deg, #58a6ff 0%, #8b7fff 100%);
+$gradient-bg: radial-gradient(circle at top left, #131a24 0%, #050709 60%);
+
+$border-light: rgba(255, 255, 255, 0.08);
+$border-medium: rgba(255, 255, 255, 0.14);
+$border-glow: rgba(88, 166, 255, 0.35);
+
+$spacing-xs: 4px;
+$spacing-sm: 8px;
+$spacing-md: 16px;
+$spacing-lg: 24px;
+$spacing-xl: 32px;
+$spacing-xxl: 48px;
+
+$radius-sm: 8px;
+$radius-md: 12px;
+$radius-lg: 20px;
+$radius-xl: 24px;
+
+$transition-fast: 0.2s ease;
+$transition-speed: 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+
+$font-family-base: "Poppins", "Segoe UI", sans-serif;
+
+$font-size-xs: 12px;
+$font-size-sm: 14px;
+$font-size-base: 16px;
+$font-size-lg: 20px;
+$font-size-xl: 32px;
+
+$breakpoint-mobile: 480px;
+$breakpoint-sm: 600px;
+$breakpoint-tablet: 768px;
+$breakpoint-desktop: 1024px;
+$breakpoint-wide: 1440px;

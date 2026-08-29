@@ -1,0 +1,64 @@
+@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as *;
+
+.dashboard-page {
+  min-height: 100vh;
+  padding-bottom: $spacing-xxl;
+}
+
+.dashboard-page__action-bar {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-md;
+  margin-top: $spacing-lg;
+  margin-bottom: $spacing-sm;
+
+  @include respond-tablet {
+    flex-direction: row;
+    justify-content: flex-end;
+  }
+}
+
+.dashboard-page__section-title {
+  display: flex;
+  align-items: center;
+  gap: $spacing-sm;
+  color: $text-primary;
+  margin-bottom: $spacing-md;
+  font-size: $font-size-base;
+
+  @include respond-tablet {
+    font-size: $font-size-lg;
+  }
+}
+
+.dashboard-page__section-title--sm {
+  font-size: $font-size-sm;
+  color: $text-secondary;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+
+  @include respond-tablet {
+    font-size: $font-size-sm;
+  }
+}
+
+.dashboard-page__chart-wrapper {
+  height: 260px;
+  width: 100%;
+  margin-top: $spacing-sm;
+
+  @include respond-tablet {
+    height: 300px;
+  }
+
+  @include respond-desktop {
+    height: 320px;
+  }
+}
+
+.dashboard-page__loader-wrapper {
+  @include flex-center;
+  min-height: 260px;
+}

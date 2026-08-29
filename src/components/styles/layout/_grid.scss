@@ -1,0 +1,71 @@
+@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as *;
+
+.app-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: $spacing-md;
+
+  @include respond-tablet {
+    padding: $spacing-lg;
+  }
+
+  @include respond-desktop {
+    padding: $spacing-xl;
+  }
+}
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: $spacing-lg;
+  margin-top: $spacing-lg;
+
+  @include respond-desktop {
+    grid-template-columns: 1.4fr 1fr;
+    gap: $spacing-xl;
+  }
+}
+
+.dashboard-grid--full {
+  grid-column: 1 / -1;
+}
+
+.dashboard-stack {
+  @include flex-column;
+  gap: $spacing-lg;
+}
+
+.dashboard-toolbar {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-md;
+  margin: $spacing-lg 0;
+}
+
+.dashboard-toolbar__search {
+  width: 100%;
+}
+
+.dashboard-toolbar__controls {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-sm;
+  width: 100%;
+
+  @include respond-sm {
+    flex-direction: row;
+    align-items: center;
+    gap: $spacing-sm;
+  }
+}
+
+.dashboard-toolbar__controls > * {
+  width: 100%;
+
+  @include respond-sm {
+    width: auto;
+    flex: 1 1 0;
+    min-width: 0;
+  }
+}

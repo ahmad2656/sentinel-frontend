@@ -1,0 +1,73 @@
+@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as *;
+
+.app-header {
+  @include flex-between;
+  flex-wrap: wrap;
+  gap: $spacing-md;
+  padding: $spacing-lg 0;
+  margin-bottom: $spacing-lg;
+  border-bottom: 1px solid $border-light;
+}
+
+.app-header__brand {
+  display: flex;
+  align-items: center;
+  gap: $spacing-md;
+}
+
+.app-header__icon {
+  @include flex-center;
+  width: 46px;
+  height: 46px;
+  position: relative;
+  bottom: 0.8rem;
+  border-radius: $radius-md;
+  background: $gradient-primary;
+  box-shadow: 0 6px 20px rgba(88, 166, 255, 0.35);
+  flex-shrink: 0;
+}
+
+.app-header__title {
+  font-size: $font-size-lg;
+  font-weight: 800;
+  letter-spacing: 0.3px;
+  background: $gradient-primary;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  @include respond-tablet {
+    font-size: $font-size-xl;
+  }
+}
+
+.app-header__subtitle {
+  color: $text-secondary;
+  font-size: $font-size-xs;
+  margin-top: 2px;
+
+  @include respond-tablet {
+    font-size: $font-size-sm;
+  }
+}
+
+.app-header__badge {
+  @include glass-effect;
+  display: flex;
+  align-items: center;
+  gap: $spacing-sm;
+  color: $text-secondary;
+  padding: 10px $spacing-md;
+  font-size: $font-size-xs;
+
+  @include respond-tablet {
+    font-size: $font-size-sm;
+  }
+}
+
+.app-header__badge-value {
+  color: $text-primary;
+  font-size: $font-size-lg;
+  font-weight: 700;
+}

@@ -1,0 +1,62 @@
+@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as *;
+
+.activity-feed {
+  @include flex-column;
+  gap: $spacing-sm;
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+.activity-feed__item {
+  display: flex;
+  gap: $spacing-md;
+  padding: $spacing-md;
+  border-radius: $radius-md;
+  background: rgba(255, 255, 255, 0.03);
+  border-left: 3px solid $border-medium;
+}
+
+.activity-feed__item--create {
+  border-left-color: $accent-green;
+}
+
+.activity-feed__item--update {
+  border-left-color: $accent-yellow;
+}
+
+.activity-feed__item--delete {
+  border-left-color: $accent-red;
+}
+
+.activity-feed__icon {
+  @include flex-center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1.5px solid;
+  flex-shrink: 0;
+}
+
+.activity-feed__content {
+  @include flex-column;
+  gap: 2px;
+}
+
+.activity-feed__description {
+  color: $text-primary;
+  font-size: $font-size-sm;
+}
+
+.activity-feed__timestamp {
+  color: $text-muted;
+  font-size: $font-size-xs;
+}
+
+.activity-feed__empty {
+  text-align: center;
+  padding: $spacing-xl;
+  color: $text-secondary;
+  font-size: $font-size-sm;
+}

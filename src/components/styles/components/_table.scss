@@ -1,0 +1,103 @@
+@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as *;
+
+.personnel-table-wrapper {
+  display: none;
+  overflow-x: auto;
+  margin-top: $spacing-md;
+
+  @include respond-tablet {
+    display: block;
+  }
+}
+
+.personnel-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.personnel-table__head {
+  color: $accent-blue;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  text-align: left;
+  padding: $spacing-md $spacing-sm;
+  border-bottom: 1px solid $border-light;
+}
+
+.personnel-table__row {
+  transition: background $transition-speed;
+
+  &:hover {
+    background: rgba(255, 255, 255, 0.05);
+  }
+}
+
+.personnel-table__cell {
+  padding: $spacing-md $spacing-sm;
+  border-bottom: 1px solid $border-light;
+  color: $text-primary;
+}
+
+.personnel-table__badge {
+  text-transform: uppercase;
+  font-size: $font-size-xs;
+  font-weight: 700;
+  background: rgba(88, 166, 255, 0.1);
+  color: $accent-blue;
+  padding: 4px $spacing-sm;
+  border-radius: $radius-md;
+  display: inline-block;
+}
+
+.personnel-table__badge--active {
+  background: rgba(63, 185, 80, 0.1);
+  color: $accent-green;
+}
+
+.personnel-table__badge--on_leave {
+  background: rgba(255, 193, 7, 0.1);
+  color: $accent-yellow;
+}
+
+.personnel-table__badge--retired {
+  background: rgba(255, 77, 77, 0.1);
+  color: $accent-red;
+}
+
+.personnel-table__actions {
+  display: flex;
+  gap: $spacing-sm;
+}
+
+.personnel-table__icon-btn {
+  @include flex-center;
+  width: 34px;
+  height: 34px;
+  border: none;
+  border-radius: $radius-sm;
+  cursor: pointer;
+  transition: transform $transition-fast;
+  font-size: 15px;
+  flex-shrink: 0;
+
+  &:hover {
+    transform: scale(1.1);
+  }
+}
+
+.personnel-table__icon-btn--edit {
+  background: $accent-yellow;
+  color: #000;
+}
+
+.personnel-table__icon-btn--delete {
+  background: $accent-red;
+  color: #fff;
+}
+
+.personnel-table__empty {
+  text-align: center;
+  padding: $spacing-xxl;
+  color: $text-secondary;
+}

@@ -1,0 +1,62 @@
+@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as *;
+
+.insights-card {
+  @include glass-effect;
+  padding: $spacing-lg;
+  border-left: 4px solid $accent-blue;
+  background: linear-gradient(135deg, rgba(88, 166, 255, 0.06) 0%, rgba(13, 17, 23, 0.4) 100%);
+}
+
+.insights-card__header {
+  display: flex;
+  align-items: center;
+  gap: $spacing-sm;
+  margin-bottom: $spacing-md;
+}
+
+.insights-card__title {
+  color: $accent-blue;
+  font-size: $font-size-base;
+  font-weight: 700;
+}
+
+.insights-card__summary {
+  color: $text-primary;
+  line-height: 1.6;
+  font-size: $font-size-sm;
+}
+
+.insights-card__stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: $spacing-md;
+  margin-top: $spacing-md;
+  padding-top: $spacing-md;
+  border-top: 1px solid $border-light;
+}
+
+.insights-card__stat {
+  display: flex;
+  flex-direction: column;
+}
+
+.insights-card__stat-value {
+  font-size: $font-size-lg;
+  font-weight: 700;
+  color: $accent-blue;
+}
+
+.insights-card__stat-label {
+  font-size: $font-size-xs;
+  color: $text-secondary;
+  text-transform: uppercase;
+}
+
+.insights-card__loading {
+  display: flex;
+  align-items: center;
+  gap: $spacing-sm;
+  color: $text-secondary;
+  font-size: $font-size-sm;
+}

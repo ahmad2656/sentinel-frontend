@@ -1,0 +1,53 @@
+@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as *;
+
+.personnel-cards {
+  display: block;
+  margin-top: $spacing-md;
+
+  @include respond-tablet {
+    display: none;
+  }
+}
+
+.personnel-card {
+  @include glass-effect;
+  padding: $spacing-md;
+  margin-bottom: $spacing-md;
+}
+
+.personnel-card__header {
+  @include flex-between;
+  margin-bottom: $spacing-sm;
+  gap: $spacing-sm;
+}
+
+.personnel-card__name {
+  color: $text-primary;
+  font-weight: 600;
+  font-size: $font-size-base;
+}
+
+.personnel-card__badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: $spacing-xs;
+  margin-bottom: $spacing-sm;
+}
+
+.personnel-card__row {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px 0;
+  border-top: 1px solid $border-light;
+  font-size: $font-size-sm;
+}
+
+.personnel-card__label {
+  color: $text-muted;
+}
+
+.personnel-card__value {
+  color: $text-primary;
+  font-weight: 500;
+}

@@ -1,0 +1,32 @@
+@use "../abstracts/variables" as *;
+
+.personnel-table__toolbar {
+  display: flex;
+  justify-content: flex-start;
+  margin-bottom: $spacing-md;
+}
+
+.personnel-table__export-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(63, 185, 80, 0.1);
+  border: 1px solid rgba(63, 185, 80, 0.35);
+  color: #3fb950;
+  padding: 8px 16px;
+  border-radius: $radius-md;
+  font-size: $font-size-sm;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background $transition-fast, transform $transition-fast, box-shadow $transition-fast;
+
+  svg {
+    font-size: 14px;
+  }
+
+  &:hover {
+    background: rgba(63, 185, 80, 0.2);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(63, 185, 80, 0.25);
+  }
+}

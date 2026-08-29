@@ -1,0 +1,13 @@
+@use "sass:math";
+
+@function rem($px, $base: 16) {
+  @return math.div($px, $base) * 1rem;
+}
+
+@function alpha($color, $opacity) {
+  @return rgba($color, $opacity);
+}
+
+@function spacing-multiple($multiplier) {
+  @return $multiplier * 8px;
+}

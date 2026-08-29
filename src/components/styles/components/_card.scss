@@ -1,0 +1,35 @@
+@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as *;
+
+.app-container {
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: $spacing-lg;
+}
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: $spacing-xl;
+  margin-top: $spacing-lg;
+
+  @include respond-desktop {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.dashboard-grid--full {
+  grid-column: 1 / -1;
+}
+
+.dashboard-stack {
+  @include flex-column;
+  gap: $spacing-lg;
+}
+
+.dashboard-toolbar {
+  @include flex-between;
+  flex-wrap: wrap;
+  gap: $spacing-md;
+  margin-bottom: $spacing-lg;
+}

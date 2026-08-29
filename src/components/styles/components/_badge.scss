@@ -1,0 +1,42 @@
+@use "../abstracts/variables" as *;
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  text-transform: uppercase;
+  font-size: $font-size-xs;
+  font-weight: 700;
+  padding: 4px $spacing-sm;
+  border-radius: $radius-md;
+}
+
+.badge--blue {
+  background: rgba(88, 166, 255, 0.1);
+  color: $accent-blue;
+}
+
+.badge--green {
+  background: rgba(63, 185, 80, 0.1);
+  color: $accent-green;
+}
+
+.badge--yellow {
+  background: rgba(255, 193, 7, 0.1);
+  color: $accent-yellow;
+}
+
+.badge--red {
+  background: rgba(255, 77, 77, 0.1);
+  color: $accent-red;
+}
+
+.badge--outline {
+  background: transparent;
+  border: 1px solid $border-medium;
+  color: $text-secondary;
+}
+
+.badge--pill {
+  border-radius: $radius-xl;
+  padding: $spacing-sm $spacing-md;
+}
